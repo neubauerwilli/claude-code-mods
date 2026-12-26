@@ -1,0 +1,10 @@
+{
+  "name": "batterie",
+  "version": "1.0.0",
+  "description": "Kontext und Wochenlimit als kleine Batterien über der Eingabe, dazu der Cache-Stand, wenn cache-keeper läuft.",
+  "author": {
+    "name": "Willi Neubauer"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/neubauerwilli/claude-code-mods"
+}

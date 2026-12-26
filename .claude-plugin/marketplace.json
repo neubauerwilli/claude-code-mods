@@ -1,0 +1,38 @@
+{
+  "name": "neubauer-mods",
+  "owner": {
+    "name": "Willi Neubauer"
+  },
+  "plugins": [
+    {
+      "name": "batterie",
+      "source": "./mods/batterie",
+      "description": "Kontext und Wochenlimit als kleine Batterien über der Eingabe, dazu der Cache-Stand, wenn cache-keeper läuft."
+    },
+    {
+      "name": "sparschranke",
+      "source": "./mods/sparschranke",
+      "description": "Fragt dich, bevor Claude über verbundene Dienste etwas erzeugt, das Guthaben kostet, und lässt Agenten nur mit gesetztem Modell los."
+    },
+    {
+      "name": "werkstatt",
+      "source": "./mods/werkstatt",
+      "description": "Ton und Hinweis, wenn Claude fertig ist oder auf dich wartet, dazu eine Tafel für deine Projekte mit /tafel."
+    },
+    {
+      "name": "hintergrund",
+      "source": "./mods/hintergrund",
+      "description": "Bewegte Hintergründe für die Claude-App: Nacht und Gold, Galaxie, Polarlicht, Tiefsee, umschaltbar mit /hintergrund."
+    },
+    {
+      "name": "cache-keeper",
+      "source": "./mods/cache-keeper",
+      "description": "Zeigt, wie lange dein Cache noch warm ist, und fragt vor einem teuren Neustart. Von Nate Herk (MIT), angepasst."
+    },
+    {
+      "name": "goal-meter",
+      "source": "./mods/goal-meter",
+      "description": "Zeigt als Balken, wie weit Claude mit deinem /goal ist. Von Nate Herk (MIT), angepasst."
+    }
+  ]
+}

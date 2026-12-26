@@ -1,0 +1,10 @@
+{
+  "name": "sparschranke",
+  "version": "1.0.0",
+  "description": "Fragt dich, bevor Claude über verbundene Dienste etwas erzeugt, das Guthaben kostet, und lässt Agenten nur mit gesetztem Modell los.",
+  "author": {
+    "name": "Willi Neubauer"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/neubauerwilli/claude-code-mods"
+}

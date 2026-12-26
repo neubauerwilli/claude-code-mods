@@ -1,0 +1,10 @@
+{
+  "name": "goal-meter",
+  "version": "1.1.0",
+  "description": "Zeigt als Balken, wie weit Claude mit deinem /goal ist. Von Nate Herk (MIT), angepasst.",
+  "author": {
+    "name": "Nate Herk"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/neubauerwilli/claude-code-mods"
+}
