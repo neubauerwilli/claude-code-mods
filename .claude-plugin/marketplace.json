@@ -33,6 +33,11 @@
       "name": "goal-meter",
       "source": "./mods/goal-meter",
       "description": "Zeigt als Balken, wie weit Claude mit deinem /goal ist. Von Nate Herk (MIT), angepasst."
+    },
+    {
+      "name": "kulissen",
+      "source": "./mods/kulissen",
+      "description": "Zehn weitere bewegte Hintergründe für die Claude-App, umschaltbar mit /kulisse, dazu ein Skill, mit dem dir Claude eigene baut."
     }
   ]
 }

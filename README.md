@@ -1,6 +1,6 @@
-# Sechs Mods für Claude Code
+# Sieben Mods für Claude Code
 
-Meine sechs Mods für Claude Code, auf Deutsch. Du kannst jeden einzeln installieren. Sie gehören zur Lektion „Hooks und Mods“ in [KI Kompass Plus](https://www.skool.com/ki-kompass-plus/about).
+Meine sieben Mods für Claude Code, auf Deutsch. Du kannst jeden einzeln installieren. Sie gehören zur Lektion „Hooks und Mods“ in [KI Kompass Plus](https://www.skool.com/ki-kompass-plus/about).
 
 | Mod | Was er macht |
 | --- | --- |
@@ -10,6 +10,7 @@ Meine sechs Mods für Claude Code, auf Deutsch. Du kannst jeden einzeln installi
 | `hintergrund` | Bewegte Hintergründe für die Claude-App: Nacht und Gold, Galaxie, Polarlicht und Tiefsee. |
 | `cache-keeper` | Zeigt, wie lange dein Cache noch warm ist, und fragt dich vor einem teuren Neustart. Von Nate Herk, von mir angepasst. |
 | `goal-meter` | Zeigt als Balken, wie weit Claude mit deinem `/goal` ist. Von Nate Herk, von mir angepasst. |
+| `kulissen` | Zehn weitere Hintergründe für die Claude-App, dazu ein Skill, mit dem dir Claude eigene baut. |
 
 ## Installieren
 
@@ -24,6 +25,7 @@ Meine sechs Mods für Claude Code, auf Deutsch. Du kannst jeden einzeln installi
 /plugin install hintergrund --marketplace neubauerwilli/claude-code-mods
 /plugin install cache-keeper --marketplace neubauerwilli/claude-code-mods
 /plugin install goal-meter --marketplace neubauerwilli/claude-code-mods
+/plugin install kulissen --marketplace neubauerwilli/claude-code-mods
 ```
 
 Bestätige mit `y` und starte danach eine neue Sitzung. Du brauchst eine aktuelle Version von Claude Code, mindestens 2.1.287.
@@ -37,6 +39,7 @@ Ein Mod ist Code und darf an deinem Rechner alles, was du auch darfst. Lass Clau
 | Befehl | Mod | Was passiert |
 | --- | --- | --- |
 | `/hintergrund galaxie` | `hintergrund` | Wechselt den Hintergrund. Möglich sind gold, galaxie, polarlicht und tiefsee. |
+| `/kulisse liste` | `kulissen` | Zeigt alle zehn Kulissen. `/kulisse regen` wechselt, `/kulisse aus` stellt das normale Aussehen wieder her. |
 | `/tafel` | `werkstatt` | Öffnet die Tafel für den Ordner, in dem du gerade arbeitest. |
 | `/tafel C:\Mein Ordner` | `werkstatt` | Nimmt einen anderen Ordner. `/tafel hier` wechselt zurück, `/tafel aus` schließt die Tafel. |
 | `/freigabe 5` | `sparschranke` | Die nächsten fünf Aufträge laufen ohne Rückfrage. `/freigabe 0` nimmt das zurück. |
@@ -66,6 +69,18 @@ Den Status bestimmst du selbst. Steht dort `erledigt`, `online`, `done`, `archiv
 - `cache-keeper` und `goal-meter` speichern ihren Stand unter `~/.claude/mods-data`. `cache-keeper` legt dort auch deine Übergaben ab, `goal-meter` liest das Ende des Chat-Protokolls deiner Sitzung.
 - `werkstatt` liest Markdown-Dateien nur, solange die Tafel offen ist.
 - Die `sparschranke` erkennt Dienste am Namen ihrer Werkzeuge. Sie ersetzt kein Ausgabenlimit beim Anbieter. Fehlt dir ein Werkzeug, ergänz es in `mods/sparschranke/hooks/register.ts`.
+
+## 🎁 Geschenk: zehn Hintergründe
+
+`kulissen` bringt zehn bewegte Hintergründe mit: loch, regen, seide, nordlicht, nebelwald, mondmeer, neonstadt, kirschbluete, wolkenmeer und goldfaden. Sie reagieren auf deine Maus. Vier davon haben einen leisen Ton, den du mit dem Lautsprecher oben in der Leiste einschaltest.
+
+- Es kann immer nur ein Mod den Hintergrund bestimmen. Schalt `hintergrund` aus, bevor du `kulissen` nimmst.
+- Die Kulissen laufen nur in der Claude-App und stellen den dunklen Modus ein.
+- Das Schwarze Loch braucht eine schnelle Grafikkarte. Auf schwachen Rechnern siehst du ein Standbild.
+
+Mit dem Skill baut dir Claude auch einen eigenen Hintergrund. Schreib einfach, was du sehen willst:
+
+> Bau mir eine eigene Kulisse: ein ruhiger Bergsee im ersten Morgenlicht, leichter Nebel überm Wasser, Farben Blaugrau und zartes Orange.
 
 ## Lizenz
 

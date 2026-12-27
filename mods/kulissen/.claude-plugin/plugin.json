@@ -1,0 +1,10 @@
+{
+  "name": "kulissen",
+  "version": "1.0.0",
+  "description": "Zehn bewegte Kulissen für die Claude-App, die auf die Maus und auf Claudes Arbeit reagieren. Mit Skill, der dir eigene baut.",
+  "author": {
+    "name": "Willi Neubauer"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/neubauerwilli/claude-code-mods"
+}
